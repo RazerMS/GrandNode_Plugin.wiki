@@ -1,5 +1,3 @@
-[[/images/molpay-developer.jpg]]
-
 __Welcome to the MOLPay GrandNode Plugin Wiki__.   
 The MOLPay GrandNode Plugin makes it easy to add MOLPay support to your GrandNode shopping cart.  In this wiki, we will discuss how to install & configure your application to use the plugin.
 
